@@ -97,42 +97,42 @@ public class App {
 		BiFunction<Integer, Integer, Integer> bf9 = (x, y) -> x / y;
 
 		System.out.println("Quasent " + bf9.apply(num, divby));
+		System.out.println("-----------------------------");
 
 		BiFunction<Integer, Integer, Integer> bf10 = (x, y) -> x % y;
 
 		System.out.println("Remender " + bf10.apply(num, divby));
-		
-		
-		BiFunction<Integer, Integer, Integer> bf11 = (x, y)->{
-			
-			Integer hcf =0;
-			
-			for(int i=1;i<=x&&i<=y;i++) {
-				if(i*x==i*y) {
-					hcf=i*x;
-				
+		System.out.println("-----------------------------");
+
+		BiFunction<Integer, Integer, Integer> bf11 = (x, y) -> {
+
+			Integer hcf = 0;
+
+			for (int i = 1; i <= x && i <= y; i++) {
+				if (i * x == i * y) {
+					hcf = i * x;
+
+				}
 			}
-			}
-				return hcf;
-			
+			return hcf;
+
 		};
 
 		System.out.println("HCF " + bf11.apply(10, 20));
-		
-		
+		System.out.println("-----------------------------");
+
 		String s1 = "Spider ";
 		String s2 = "Man";
-				
-		BiFunction<String,String,String> bf111 = (str1,str2)-> str1.concat(str2);
+
+		BiFunction<String, String, String> bf12 = (str1, str2) -> str1.concat(str2);
+		System.out.println("Concate :" + bf12.apply(s1, s2));
+
+		System.out.println("-----------------------------");
 		
-		
-		
-		
-		
-		
-		
-		
-		
+		BiFunction<String, String, String> bf13 = (str1, str2) -> (str1.length()>str2.length())?str1:str2;
+		System.out.println("Greater string is :" + bf13.apply(s1, s2));
+
+		System.out.println("-----------------------------");
 
 	}
 
