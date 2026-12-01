@@ -131,6 +131,39 @@ public class App {
 
 		System.out.println("is strings are anagrams :" + bp10.test(s21, s22));
 		System.out.println("---------------------------");
+		
+		String s31 = "ABCD";
+		String s32 = "ABBD";
+		
+		BiPredicate<String, String> bp11 = (str1, str2) -> (str1.charAt(0) == str2.charAt(0)) ? true : false;
+
+		System.out.println("is both start with same character :" + bp11.test(s31, s32));
+		System.out.println("---------------------------");
+		
+		BiPredicate<String, String> bp12 = (str1, str2) -> (str1.charAt(str1.length()-1) == str2.charAt(str2.length()-1)) ? true : false;
+
+		System.out.println("is both start with same character :" + bp12.test(s31, s32));
+		System.out.println("---------------------------");
+		
+		String s41 = "Apple";
+		Character ch41 = 'q';
+		
+		BiPredicate<String,Character> bp13 = (str,ch)->{
+			
+			for(int i=0;i<str.length();i++) {
+				if(str.charAt(i)==ch)
+					return true;
+				
+			}
+			
+			return false;
+			
+		};
+		
+		System.out.println("is character present in string :" + bp13.test(s41, ch41));
+		System.out.println("---------------------------");
+		
+		
 	}
 
 }
