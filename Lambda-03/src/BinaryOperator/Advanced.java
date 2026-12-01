@@ -45,10 +45,7 @@ public class Advanced {
 //			
 //		};
 		
-		PrintStream ps = new PrintStream("SSS");
 		
-		ps.print(" igyb"+5);
-
 	}
 
 }
