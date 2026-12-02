@@ -36,21 +36,13 @@ public class App {
 		UnaryOperator<String> uo3 = (str) -> {
 
 			StringBuilder sb = new StringBuilder(str);
-			HashSet<Character> ch = new HashSet<>();
-
-			for (int i = 0; i < str.length(); i++) {
-				ch.add(str.charAt(i));
+			
+			for(int i=0;i<str.length();i++) {
+				for(int j=i+1;j<str.length();i++);
+				if()
 			}
-
-			ArrayList<Character> list = new ArrayList<>(ch);
-
-			String newStr = "";
-
-			for (int i = 0; i < list.size(); i++) {
-				newStr = newStr.concat(String.valueOf(list.get(i)));
-			}
-
-			return newStr;
+			
+			return sb.toString();
 
 		};
 

@@ -38,8 +38,9 @@ public class App2 {
 			Thread t1 = new Thread(rn);
 			t1.start();
 		}
-		
-		list.forEach((li)->System.out.println("-->"+li));
+
+		// not valid
+		// list.forEach((li)->System.out.println("-->"+li));
 
 	}
 
