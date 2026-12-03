@@ -51,6 +51,8 @@ public class App {
 		list1.add(78.20);
 		list1.add("XYZ");
 		
+		Stream<Object> s22 = list1.stream();
+		
 		
 
 	}

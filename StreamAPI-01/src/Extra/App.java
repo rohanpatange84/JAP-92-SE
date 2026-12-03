@@ -3,7 +3,7 @@ package Extra;
 class Count {
 	volatile int cnt;
 
-	public void increment() {
+	public  void increment() {
 		cnt++;
 	}
 }
@@ -22,6 +22,8 @@ class Ram extends Thread {
 		for (int i = 0; i < 10000; i++) {
 
 			count.increment();
+			
+			
 		}
 
 	}
@@ -41,6 +43,8 @@ class Sham extends Thread {
 		for (int i = 0; i < 10000; i++) {
 
 			count.increment();
+			
+			
 		}
 
 	}
@@ -60,9 +64,13 @@ public class App {
 
 		s1.start();
 
-		Thread.sleep(2000);
+		r1.join();
+		s1.join();
+		
 
 		System.out.println(c1.cnt);
+		
+		s1.start();
 
 	}
 
