@@ -2,7 +2,6 @@ package p5;
 
 import java.util.Arrays;
 import java.util.List;
-import java.util.function.BiPredicate;
 import java.util.function.Function;
 import java.util.function.Predicate;
 
@@ -21,11 +20,6 @@ public class App {
 			return predict;
 		};
 
-		Function<String, BiPredicate<String,String>> checkLetterBi = (String n) -> {
-
-			BiPredicate<String,String> predict = (name,n1) -> name.startsWith(n1);
-			return predict;
-		};
 
 		Function<String, Predicate<String>> checkFun = new Function<String, Predicate<String>>() {
 
@@ -44,8 +38,7 @@ public class App {
 		long movieCnt1 = movies.stream().filter(checkLetter.apply("S")).count();
 		System.out.println(movieCnt1);
 		
-		long movieCnt2 = movies.stream().filter((Predicate<? super String>) checkLetterBi.apply("S")).count();
-		System.out.println(movieCnt2);
+		
 
 	}
 
