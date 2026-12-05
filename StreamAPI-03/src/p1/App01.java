@@ -40,6 +40,11 @@ public class App01 {
 		Optional<Integer> result = list.stream().reduce((a, b) -> a + b);
 
 		System.out.println(result.get());
+		
+		
+		int sumSquare  = list.stream().map(n->n*n).reduce(0,Integer::sum);
+		
+		System.out.println("SumSquare: "+sumSquare);
 
 	}
 
