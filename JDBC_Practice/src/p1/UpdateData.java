@@ -22,7 +22,7 @@ public class UpdateData {
 
 			Class.forName("com.mysql.cj.jdbc.Driver");
 
-			Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/jap92", "root", "7666");
+			Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/jap92","root","7666");
 
 			String quary = "UPDATE student SET name = ?,marks=? WHERE id=?";
 

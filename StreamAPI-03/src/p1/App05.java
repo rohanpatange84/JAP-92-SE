@@ -82,7 +82,7 @@ class Employee {
 public class App05 {
 	public static void main(String[] args) {
 		
-	//	1. Filter employees with salary > 50,000
+	
 		List<Employee> list = new ArrayList<>();
 
 		Employee e1 = new Employee("Amit", 70000, "IT");
@@ -96,23 +96,24 @@ public class App05 {
 		list.add(e3);
 		list.add(e4);
 
-	//	2. Get employee names only
+//		1. Filter employees with salary > 50,000
 		List<Employee> greaterSalary = list.stream().filter(ls -> ls.getSalary() > 50000).collect(Collectors.toList());
 
 		System.out.println(greaterSalary);
 
+//		2. Get employee names only
 		List<String> name = list.stream().map(ls -> ls.getName()).collect(Collectors.toList());
 
 		System.out.println(name);
 		
 		
-	//	3 :IT Department Employees
+//	    3 :IT Department Employees
 		List<Employee> ITEmp = list.stream().filter(ls -> ls.getDepartment().equals("IT")).collect(Collectors.toList());
 
 		System.out.println(ITEmp);
 		
-	//  4 :Get names of employees who belong to "IT" department
-		
+
+//      4 :Get names of employees who belong to "IT" department
 		List<String> nameIT = list.stream().filter(ls -> ls.getDepartment().equals("IT")).map(ls -> ls.getName()).collect(Collectors.toList());
 
 		System.out.println(nameIT);
