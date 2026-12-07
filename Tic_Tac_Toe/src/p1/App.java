@@ -1,18 +1,14 @@
 package p1;
 
-import java.util.Arrays;
 import java.util.Scanner;
 
 public class App {
 	
 	 static Scanner sc = new Scanner(System.in);
 	
-	public static String[][] setValueX(String arr[][]) {
-		int num[][] = new int[3][3];
+	public static String[][] setValueX(String arr[][],int num[][]) {
 		System.out.println("Enter player 1  'X at");
-		System.out.println("1  2  3");
-		System.out.println("4  5  6");
-		System.out.println("7  8  9");
+		printarr(arr);
 		
 		int n=sc.nextInt();
 		
@@ -38,12 +34,9 @@ public class App {
 		
 	}
 
-	public static String[][] setValueY(String arr[][]) {
-		int num[][] = new int[3][3];
+	public static String[][] setValueY(String arr[][],int num[][]) {
 		System.out.println("Enter player 2  'O' at");
-		System.out.println("1  2  3");
-		System.out.println("4  5  6");
-		System.out.println("7  8  9");
+		printarr(arr);
 		
 		int n=sc.nextInt();
 		
@@ -83,20 +76,23 @@ public class App {
 	public static void main(String[] args) {
 		
 		String arr[][] = new String[3][3];
-		
 		for (String[] row : arr) {
 		    java.util.Arrays.fill(row, "-"); // Fills every cell with 5
 		}
-
-		
+		int num[][] = { { 1, 2, 3 },
+						{ 4, 5, 6 }, 
+						{ 7, 8, 9 } };
 		
 		boolean light=true;
 		
-		printarr(arr);
-		
-		setValueX(arr);
-		
-		printarr(arr);
+		for(int i=1;i<9;i++) {
+			if(i%2==0) {
+				setValueY(arr,num);
+			}else {
+				setValueX(arr,num);
+				
+			}
+		}
 		
 		
 		
