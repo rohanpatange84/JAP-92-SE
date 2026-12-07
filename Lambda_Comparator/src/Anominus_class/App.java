@@ -55,7 +55,7 @@ public class App {
 
 		};
 
-		List<Runnable> list = new ArrayList();
+		List<Runnable> list = new ArrayList<Runnable>();
 
 		list.add(task1);
 		list.add(task2);
