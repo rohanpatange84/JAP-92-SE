@@ -12,6 +12,9 @@ public class App03 {
 			List<Integer>list2 = list.stream().filter((num)->num%5==0?true:false).map((num)->num*2).collect(Collectors.toList());
 			
 			System.out.println(list2);
+			
+			
+			
 
 		}
 }
